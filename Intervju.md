@@ -1,0 +1,7 @@
+1. Da li mi možete opisati šta aplikacija treba da radi?
+2. Ko su ciljani korisnici aplikacije?
+3. Možete li mi opisati koje podatke je potrebno čuvati o radnicima, firmama, vlasnicima firmi i eventualno o ostalim potrebnim evidencijama?
+4. Da li aplikacija treba da ima više vrsta korisnika(u smislu administrator, radnik...)?
+5. Koji podaci trebaju opisati evidenciju neke inspekcije?
+6. Kakve sve izvještaje treba aplikacija da kreira?
+
